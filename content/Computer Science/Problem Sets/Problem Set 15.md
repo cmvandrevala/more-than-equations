@@ -18,6 +18,7 @@ graph TB
     E-->C
     D-->A
     G-->E
+    C-->A
 ```
 
 1. Is this a directed or undirected graph?
