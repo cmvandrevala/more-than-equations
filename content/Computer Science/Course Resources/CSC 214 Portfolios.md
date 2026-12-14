@@ -41,9 +41,9 @@ You will hand in your portfolios as an assignment on Blackboard, similar to how 
 
 The grade breakdown for each portfolios is as follows:
 
-| Part            | Percent |
-| --------------- | ------- |
-| Semester-Long Project    | 60%     |
-| Ideation / Initial Submission        | 10%     |
-| Self-Reflection | 15%     |
-| Peer Review     | 15%     |
+| Part | Percent |
+| ---- | ------- |
+| Semester-Long Project | 60% |
+| Ideation / Initial Submission | 10% |
+| Self-Reflection | 15% |
+| Peer Review | 15% |
